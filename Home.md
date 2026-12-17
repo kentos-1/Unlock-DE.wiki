@@ -10,6 +10,7 @@ Unlock DE — доработка Windows-интерфейса установщи
 
 ## Справочник
 
+- [Каталог контента: Ultimate, Vintage и The Album](Content-Catalog)
 - [Проблемы и решения](Troubleshooting)
 - [Сборка и проверки](Development)
 
